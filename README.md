@@ -2,6 +2,11 @@
 
 `merge-bot` is a Python tool designed to simplify merging changes from an upstream Git repository into a downstream repository. It automates the process of fetching, merging, and committing changes with a variety of configurable options, making it a valuable tool for maintaining synchronized codebases.
 
+> [!IMPORTANT]
+> `merge-bot` is no longer used or actively maintained by the ShiftStack team.
+> Users are encouraged to migrate to its actively maintained successor,
+> [rebasebot](https://github.com/openshift-eng/rebasebot/).
+
 ## Features
 
 - Merge changes from an upstream repository into a downstream GitHub branch.
@@ -99,4 +104,4 @@ Contributions are welcome! Please submit a pull request or open an issue to disc
 
 ---
 
-For any questions or support, feel free to contact the maintainers via a Github issue.
+For any questions or support, feel free to contact the maintainers via a GitHub issue.
